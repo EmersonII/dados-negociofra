@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nome": "Espresso Aurora",
+    "preco": 8.0,
+    "descricao": "Café intenso e encorpado",
+    "categoria": "Cafés Quentes",
+    "disponivel": true
+  },
+  {
+    "id": 2,
+    "nome": "Cappuccino Cremoso",
+    "preco": 14.0,
+    "descricao": "Leite vaporizado e canela",
+    "categoria": "Cafés Quentes",
+    "disponivel": true
+  },
+  {
+    "id": 3,
+    "nome": "Latte Baunilha",
+    "preco": 16.0,
+    "descricao": "Café suave com toque de baunilha",
+    "categoria": "Cafés Quentes",
+    "disponivel": true
+  },
+  {
+    "id": 4,
+    "nome": "Cold Brew",
+    "preco": 15.0,
+    "descricao": "Café gelado extraído a frio",
+    "categoria": "Cafés Gelados",
+    "disponivel": true
+  },
+  {
+    "id": 5,
+    "nome": "Mocha Chocolate",
+    "preco": 17.0,
+    "descricao": "Café com chocolate e chantilly",
+    "categoria": "Cafés Quentes",
+    "disponivel": true
+  },
+  {
+    "id": 6,
+    "nome": "Chá de Camomila",
+    "preco": 7.0,
+    "descricao": "Infusão calmante de camomila",
+    "categoria": "Bebidas Não Cafeinadas",
+    "disponivel": true
+  },
+  {
+    "id": 7,
+    "nome": "Suco de Laranja",
+    "preco": 10.0,
+    "descricao": "Suco natural espremido na hora",
+    "categoria": "Sucos",
+    "disponivel": true
+  },
+  {
+    "id": 8,
+    "nome": "Pão de Queijo",
+    "preco": 9.0,
+    "descricao": "Pão de queijo quentinho e crocante",
+    "categoria": "Salgados",
+    "disponivel": true
+  },
+  {
+    "id": 9,
+    "nome": "Croissant de Manteiga",
+    "preco": 12.0,
+    "descricao": "Croissant folhado assado diariamente",
+    "categoria": "Padaria",
+    "disponivel": true
+  },
+  {
+    "id": 10,
+    "nome": "Bolo de Cenoura",
+    "preco": 11.0,
+    "descricao": "Fatia de bolo com cobertura de chocolate",
+    "categoria": "Doces",
+    "disponivel": true
+  }
+]
